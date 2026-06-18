@@ -1,0 +1,17 @@
+[
+  { "type": "rubric", "text": "Pagina 183" },
+  { "type": "rubric", "text": "Acción de Gracias II" },
+  { "type": "rubric", "text": "Alabanza a Dios Padre" },
+  { "type": "presidente", "text": "Santo eres Tú, ¡oh, Dios!, todopoderoso y misericordiosísimo Señor. Santo eres Tú y grande en la majestad de tu gloria. De tal manera amaste al mundo que diste a tu Hijo unigénito para que todo aquel que en Él cree no se pierda, mas tenga vida eterna, y le enviaste al mundo para cumplir por nosotros tu santa voluntad y consumar nuestra salvación. Él," },
+
+  { "type": "rubric", "text": "Las Palabras de Nuestro Señor Jesucristo" },
+  { "type": "presidente", "text": "Nuestro Señor Jesucristo, la noche en que fue entregado, tomó pan; y habiendo dado gracias, lo partió y dio a sus discípulos, diciendo: Tomen, coman; esto es mi + Cuerpo que por ustedes es dado. Hagan esto en memoria de Mí." },
+  { "type": "presidente", "text": "Asimismo tomó la copa, después de haber cenado, y habiendo dado gracias, la dio a ellos, diciendo: Beban de ella todos; esta copa es el nuevo pacto en mi + Sangre, que es derramada por ustedes y por muchos para el perdón de los pecados. Hagan esto, todas las veces que beben, en memoria de Mí." },
+
+  { "type": "rubric", "text": "Súplica por el Espíritu Santo" },
+  { "type": "presidente", "text": "Al recordar, por tanto, su precepto saludable, su vivificante pasión y muerte, su gloriosa resurrección y ascensión, y la promesa de su segunda venida, te damos gracias, Señor Dios todopoderoso, y te suplicamos que aceptes misericordiosamente nuestra alabanza y acción de gracias y nos bendigas a nosotros, tus hijos, de modo que todos los que participamos en el santo Cuerpo de Cristo y de su preciosa Sangre seamos llenos de tu paz y gozo celestiales; y haz que, al recibir el perdón de los pecados, juntamente con los dones de vida y salvación, seamos santificados en cuerpo y alma, y participemos de la herencia de los santos en luz." },
+
+  { "type": "rubric", "text": "Doxología" },
+  { "type": "presidente", "text": "A Tí, ¡oh, Dios!, Padre, Hijo y Espíritu Santo, sean todo honor y gloria en tu santa iglesia, por los siglos de los siglos." },
+  { "type": "congregacion", "text": "Amén." }
+]

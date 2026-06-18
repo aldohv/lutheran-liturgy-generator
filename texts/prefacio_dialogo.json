@@ -1,0 +1,10 @@
+[
+  { "type": "rubric", "text": "Pagina 180" },
+  { "type": "rubric", "text": "Prefacio" },
+  { "type": "presidente", "text": "El Señor sea con ustedes." },
+  { "type": "congregacion", "text": "Y con tu espíritu." },
+  { "type": "presidente", "text": "Eleven sus corazones." },
+  { "type": "congregacion", "text": "Los elevamos al Señor." },
+  { "type": "presidente", "text": "Demos gracias al Señor nuestro Dios." },
+  { "type": "congregacion", "text": "Dárselas es digno y justo." }
+]

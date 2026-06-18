@@ -1,0 +1,10 @@
+[
+  { "type": "rubric", "text": "Pagina 190" },
+  { "type": "rubric", "text": "Salutación y Benedicamus" },
+  { "type": "presidente", "text": "El Señor sea con ustedes." },
+  { "type": "congregacion", "text": "Y con tu Espíritu." },
+  { "type": "presidente", "text": "Bendigamos al Señor." },
+  { "type": "congregacion", "text": "Demos gracias a Dios." },
+  { "type": "presidente", "text": "El Señor te bendiga y te guarde. Haga el Señor resplandecer su rostro sobre ti y tenga de ti misericordia. Vuelva el Señor su rostro a ti y + te conceda la paz." },
+  { "type": "congregacion", "text": "Amén, Amén, Amén." }
+]

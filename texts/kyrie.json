@@ -1,0 +1,30 @@
+[
+    {
+      "type": "rubric",
+      "text": "El Kyrie (cantado)"
+    },
+    {
+      "type": "presidente",
+      "text": "Señor, ten piedad de nosotros."
+    },
+    {
+      "type": "congregacion",
+      "text": "Señor, ten piedad de nosotros."
+    },
+    {
+      "type": "presidente",
+      "text": "Cristo, ten piedad de nosotros."
+    },
+    {
+      "type": "congregacion",
+      "text": "Cristo, ten piedad de nosotros."
+    },
+    {
+      "type": "presidente",
+      "text": "Señor, ten piedad de nosotros."
+    },
+    {
+      "type": "congregacion",
+      "text": "Señor, ten piedad de nosotros."
+    }
+  ]

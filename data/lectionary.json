@@ -1,0 +1,587 @@
+{
+  "Epifanía": {
+    "temporada": "Epifanía",
+    "color": "blanco",
+    "gloria": true,
+    "aleluya": true,
+    "lecturas": {
+      "antiguo_testamento": "Isaías 60:1-6",
+      "epistola": "Efesios 3:1-12",
+      "evangelio": "Mateo 2:1-12"
+    }
+  },
+
+  "1º Domingo después de Epifanía": {
+    "color": "verde",
+    "lecturas": {
+      "antiguo_testamento": "1 Reyes 8:6-13",
+      "epistola": "Romanos 12:1-5",
+      "evangelio": "Lucas 2:41-52"
+    }
+  },
+
+  "2º Domingo después de Epifanía": {
+    "color": "verde",
+    "lecturas": {
+      "antiguo_testamento": "Amós 9:11-15",
+      "epistola": "Romanos 12:6-16",
+      "evangelio": "Juan 2:1-11"
+    }
+  },
+
+  "Transfiguración": {
+    "temporada": "Epifanía",
+    "color": "blanco",
+    "gloria": true,
+    "aleluya": true,
+    "lecturas": {
+      "antiguo_testamento": "Éxodo 34:29-35",
+      "epistola": "2 Pedro 1:16-21",
+      "evangelio": "Mateo 17:1-9"
+    }
+  },
+
+  "Septuagésima": {
+    "temporada": "Pre-Cuaresma",
+    "color": "verde",
+    "gloria": true,
+    "aleluya": false,
+    "lecturas": {
+      "antiguo_testamento": "Éxodo 17:1-7",
+      "epistola": "1 Corintios 9:24-10:5",
+      "evangelio": "Mateo 20:1-16"
+    }
+  },
+
+  "Sexagésima": {
+    "temporada": "Pre-Cuaresma",
+    "color": "verde",
+    "gloria": true,
+    "aleluya": false,
+    "lecturas": {
+      "antiguo_testamento": "Isaías 55:10-13",
+      "epistola": "2 Corintios 11:19-12:9",
+      "evangelio": "Lucas 8:4-15"
+    }
+  },
+
+  "Quincuagésima": {
+    "temporada": "Pre-Cuaresma",
+    "color": "verde",
+    "gloria": true,
+    "aleluya": false,
+    "lecturas": {
+      "antiguo_testamento": "1 Samuel 16:1-13",
+      "epistola": "1 Corintios 13:1-13",
+      "evangelio": "Lucas 18:31-43"
+    }
+  },
+
+  "Invocabit": {
+    "temporada": "Cuaresma",
+    "color": "morado",
+    "gloria": false,
+    "aleluya": false,
+    "lecturas": {
+      "antiguo_testamento": "Génesis 3:1-21",
+      "epistola": "2 Corintios 6:1-10",
+      "evangelio": "Mateo 4:1-11"
+    }
+  },
+
+  "Reminiscere": {
+    "temporada": "Cuaresma",
+    "color": "morado",
+    "gloria": false,
+    "aleluya": false,
+    "lecturas": {
+      "antiguo_testamento": "Génesis 32:22-32",
+      "epistola": "1 Tesalonicenses 4:1-7",
+      "evangelio": "Mateo 15:21-28"
+    }
+  },
+
+  "Oculi": {
+    "temporada": "Cuaresma",
+    "color": "morado",
+    "gloria": false,
+    "aleluya": false,
+    "lecturas": {
+      "antiguo_testamento": "Éxodo 8:16-24",
+      "epistola": "Efesios 5:1-9",
+      "evangelio": "Lucas 11:14-28"
+    }
+  },
+
+  "Laetare": {
+    "temporada": "Cuaresma",
+    "color": "rosado",
+    "gloria": false,
+    "aleluya": false,
+    "lecturas": {
+      "epistola": "Gálatas 4:21-31",
+      "evangelio": "Juan 6:1-15"
+    }
+  },
+
+  "Judica": {
+    "temporada": "Cuaresma",
+    "color": "morado",
+    "gloria": false,
+    "aleluya": false,
+    "lecturas": {
+      "epistola": "Hebreos 9:11-15",
+      "evangelio": "Juan 8:46-59"
+    }
+  },
+
+  "Palmarum": {
+    "temporada": "Cuaresma",
+    "color": "rojo",
+    "gloria": false,
+    "aleluya": false,
+    "lecturas": {
+      "epistola": "Filipenses 2:5-11",
+      "evangelio": "Mateo 26:1-27:66"
+    }
+  },
+  "Resurrección": {
+    "temporada": "Pascua",
+    "color": "blanco",
+    "gloria": true,
+    "aleluya": true,
+    "lecturas": {
+      "epistola": "1 Corintios 5:6-8",
+      "evangelio": "Marcos 16:1-8"
+    }
+  },
+
+  "Quasimodogeniti": {
+    "temporada": "Pascua",
+    "color": "blanco",
+    "gloria": true,
+    "aleluya": true,
+    "lecturas": {
+      "epistola": "1 Juan 5:4-10",
+      "evangelio": "Juan 20:19-31"
+    }
+  },
+
+  "Misericordias Domini": {
+    "temporada": "Pascua",
+    "color": "blanco",
+    "gloria": true,
+    "aleluya": true,
+    "lecturas": {
+      "epistola": "1 Pedro 2:21-25",
+      "evangelio": "Juan 10:11-16"
+    }
+  },
+
+  "Jubilate": {
+    "temporada": "Pascua",
+    "color": "blanco",
+    "gloria": true,
+    "aleluya": true,
+    "lecturas": {
+      "epistola": "1 Pedro 2:11-20",
+      "evangelio": "Juan 16:16-23"
+    }
+  },
+
+  "Cantate": {
+    "temporada": "Pascua",
+    "color": "blanco",
+    "gloria": true,
+    "aleluya": true,
+    "lecturas": {
+      "epistola": "Santiago 1:16-21",
+      "evangelio": "Juan 16:5-15"
+    }
+  },
+
+  "Rogate": {
+    "temporada": "Pascua",
+    "color": "blanco",
+    "gloria": true,
+    "aleluya": true,
+    "lecturas": {
+      "epistola": "Santiago 1:22-27",
+      "evangelio": "Juan 16:23-30"
+    }
+  },
+
+  "Exaudi": {
+    "temporada": "Pascua",
+    "color": "blanco",
+    "gloria": true,
+    "aleluya": true,
+    "lecturas": {
+      "epistola": "1 Pedro 4:7-11",
+      "evangelio": "Juan 15:26-16:4"
+    }
+  },
+
+  "Ascensión": {
+    "temporada": "Pascua",
+    "color": "blanco",
+    "gloria": true,
+    "aleluya": true,
+    "lecturas": {
+      "epistola": "Hechos 1:1-11",
+      "evangelio": "Marcos 16:14-20"
+    }
+  },
+
+  "Pentecostés": {
+    "temporada": "Pentecostés",
+    "color": "rojo",
+    "gloria": true,
+    "aleluya": true,
+    "lecturas": {
+      "epistola": "Hechos 2:1-13",
+      "evangelio": "Juan 14:23-31"
+    }
+  },
+
+  "Santísima Trinidad": {
+    "temporada": "Trinidad",
+    "color": "blanco",
+    "gloria": true,
+    "aleluya": true,
+    "lecturas": {
+      "epistola": "Romanos 11:33-36",
+      "evangelio": "Juan 3:1-15"
+    }
+  }
+  ,
+"1º Domingo de Adviento": {
+  "temporada": "Adviento",
+  "color": "morado",
+  "gloria": false,
+  "aleluya": false,
+  "lecturas": {
+    "epistola": "Romanos 13:11-14",
+    "evangelio": "Mateo 21:1-9"
+  }
+},
+
+"2º Domingo de Adviento": {
+  "temporada": "Adviento",
+  "color": "morado",
+  "gloria": false,
+  "aleluya": false,
+  "lecturas": {
+    "epistola": "Romanos 15:4-13",
+    "evangelio": "Lucas 21:25-36"
+  }
+},
+
+"Gaudete": {
+  "temporada": "Adviento",
+  "color": "rosado",
+  "gloria": false,
+  "aleluya": false,
+  "lecturas": {
+    "epistola": "Filipenses 4:4-7",
+    "evangelio": "Juan 1:19-28"
+  }
+},
+
+"4º Domingo de Adviento": {
+  "temporada": "Adviento",
+  "color": "morado",
+  "gloria": false,
+  "aleluya": false,
+  "lecturas": {
+    "epistola": "1 Corintios 4:1-5",
+    "evangelio": "Lucas 1:26-38"
+  }
+},
+
+"Navidad": {
+  "temporada": "Navidad",
+  "color": "blanco",
+  "gloria": true,
+  "aleluya": true,
+  "lecturas": {
+    "epistola": "Tito 2:11-14",
+    "evangelio": "Lucas 2:1-14"
+  }
+}
+,
+"1º Domingo después de Trinidad": {
+  "temporada": "Trinidad",
+  "color": "verde",
+  "gloria": true,
+  "aleluya": true,
+  "lecturas": {
+    "epistola": "1 Juan 4:16-21",
+    "evangelio": "Lucas 16:19-31"
+  }
+},
+
+"2º Domingo después de Trinidad": {
+  "temporada": "Trinidad",
+  "color": "verde",
+  "gloria": true,
+  "aleluya": true,
+  "lecturas": {
+    "epistola": "1 Juan 3:13-18",
+    "evangelio": "Lucas 14:16-24"
+  }
+},
+
+"3º Domingo después de Trinidad": {
+  "temporada": "Trinidad",
+  "color": "verde",
+  "gloria": true,
+  "aleluya": true,
+  "lecturas": {
+    "epistola": "1 Pedro 5:6-11",
+    "evangelio": "Lucas 15:1-10"
+  }
+},
+
+"4º Domingo después de Trinidad": {
+  "temporada": "Trinidad",
+  "color": "verde",
+  "gloria": true,
+  "aleluya": true,
+  "lecturas": {
+    "epistola": "Romanos 8:18-23",
+    "evangelio": "Lucas 6:36-42"
+  }
+},
+
+"5º Domingo después de Trinidad": {
+  "temporada": "Trinidad",
+  "color": "verde",
+  "gloria": true,
+  "aleluya": true,
+  "lecturas": {
+    "epistola": "1 Pedro 3:8-15",
+    "evangelio": "Lucas 5:1-11"
+  }
+},
+
+"6º Domingo después de Trinidad": {
+  "temporada": "Trinidad",
+  "color": "verde",
+  "gloria": true,
+  "aleluya": true,
+  "lecturas": {
+    "epistola": "Romanos 6:3-11",
+    "evangelio": "Mateo 5:20-26"
+  }
+},
+
+"7º Domingo después de Trinidad": {
+  "temporada": "Trinidad",
+  "color": "verde",
+  "gloria": true,
+  "aleluya": true,
+  "lecturas": {
+    "epistola": "Romanos 6:19-23",
+    "evangelio": "Marcos 8:1-9"
+  }
+},
+
+"8º Domingo después de Trinidad": {
+  "temporada": "Trinidad",
+  "color": "verde",
+  "gloria": true,
+  "aleluya": true,
+  "lecturas": {
+    "epistola": "Romanos 8:12-17",
+    "evangelio": "Mateo 7:15-23"
+  }
+},
+
+"9º Domingo después de Trinidad": {
+  "temporada": "Trinidad",
+  "color": "verde",
+  "gloria": true,
+  "aleluya": true,
+  "lecturas": {
+    "epistola": "1 Corintios 10:6-13",
+    "evangelio": "Lucas 16:1-9"
+  }
+},
+
+"10º Domingo después de Trinidad": {
+  "temporada": "Trinidad",
+  "color": "verde",
+  "gloria": true,
+  "aleluya": true,
+  "lecturas": {
+    "epistola": "1 Corintios 12:1-11",
+    "evangelio": "Lucas 19:41-48"
+  }
+},
+
+"11º Domingo después de Trinidad": {
+  "temporada": "Trinidad",
+  "color": "verde",
+  "gloria": true,
+  "aleluya": true,
+  "lecturas": {
+    "epistola": "1 Corintios 15:1-10",
+    "evangelio": "Lucas 18:9-14"
+  }
+},
+
+"12º Domingo después de Trinidad": {
+  "temporada": "Trinidad",
+  "color": "verde",
+  "gloria": true,
+  "aleluya": true,
+  "lecturas": {
+    "epistola": "2 Corintios 3:4-11",
+    "evangelio": "Marcos 7:31-37"
+  }
+},
+
+"13º Domingo después de Trinidad": {
+  "temporada": "Trinidad",
+  "color": "verde",
+  "gloria": true,
+  "aleluya": true,
+  "lecturas": {
+    "epistola": "Gálatas 3:15-22",
+    "evangelio": "Lucas 10:23-37"
+  }
+},
+
+"14º Domingo después de Trinidad": {
+  "temporada": "Trinidad",
+  "color": "verde",
+  "gloria": true,
+  "aleluya": true,
+  "lecturas": {
+    "epistola": "Gálatas 5:16-24",
+    "evangelio": "Lucas 17:11-19"
+  }
+},
+
+"15º Domingo después de Trinidad": {
+  "temporada": "Trinidad",
+  "color": "verde",
+  "gloria": true,
+  "aleluya": true,
+  "lecturas": {
+    "epistola": "Gálatas 5:25-6:10",
+    "evangelio": "Mateo 6:24-34"
+  }
+},
+
+"16º Domingo después de Trinidad": {
+  "temporada": "Trinidad",
+  "color": "verde",
+  "gloria": true,
+  "aleluya": true,
+  "lecturas": {
+    "epistola": "Efesios 3:13-21",
+    "evangelio": "Lucas 7:11-17"
+  }
+},
+
+"17º Domingo después de Trinidad": {
+  "temporada": "Trinidad",
+  "color": "verde",
+  "gloria": true,
+  "aleluya": true,
+  "lecturas": {
+    "epistola": "Efesios 4:1-6",
+    "evangelio": "Lucas 14:1-11"
+  }
+},
+
+"18º Domingo después de Trinidad": {
+  "temporada": "Trinidad",
+  "color": "verde",
+  "gloria": true,
+  "aleluya": true,
+  "lecturas": {
+    "epistola": "1 Corintios 1:4-9",
+    "evangelio": "Mateo 22:34-46"
+  }
+},
+
+"19º Domingo después de Trinidad": {
+  "temporada": "Trinidad",
+  "color": "verde",
+  "gloria": true,
+  "aleluya": true,
+  "lecturas": {
+    "epistola": "Efesios 4:22-28",
+    "evangelio": "Mateo 9:1-8"
+  }
+},
+
+"20º Domingo después de Trinidad": {
+  "temporada": "Trinidad",
+  "color": "verde",
+  "gloria": true,
+  "aleluya": true,
+  "lecturas": {
+    "epistola": "Efesios 5:15-21",
+    "evangelio": "Mateo 22:1-14"
+  }
+},
+
+"21º Domingo después de Trinidad": {
+  "temporada": "Trinidad",
+  "color": "verde",
+  "gloria": true,
+  "aleluya": true,
+  "lecturas": {
+    "epistola": "Efesios 6:10-17",
+    "evangelio": "Juan 4:46-54"
+  }
+},
+
+"22º Domingo después de Trinidad": {
+  "temporada": "Trinidad",
+  "color": "verde",
+  "gloria": true,
+  "aleluya": true,
+  "lecturas": {
+    "epistola": "Filipenses 1:3-11",
+    "evangelio": "Mateo 18:23-35"
+  }
+},
+
+"23º Domingo después de Trinidad": {
+  "temporada": "Trinidad",
+  "color": "verde",
+  "gloria": true,
+  "aleluya": true,
+  "lecturas": {
+    "epistola": "Filipenses 3:17-21",
+    "evangelio": "Mateo 22:15-22"
+  }
+},
+
+"24º Domingo después de Trinidad": {
+  "temporada": "Trinidad",
+  "color": "verde",
+  "gloria": true,
+  "aleluya": true,
+  "lecturas": {
+    "epistola": "Colosenses 1:9-14",
+    "evangelio": "Mateo 9:18-26"
+  }
+},
+
+"25º Domingo después de Trinidad": {
+  "temporada": "Trinidad",
+  "color": "verde",
+  "gloria": true,
+  "aleluya": true,
+  "lecturas": {
+    "epistola": "1 Tesalonicenses 4:13-18",
+    "evangelio": "Mateo 24:15-28"
+  }
+}
+}
